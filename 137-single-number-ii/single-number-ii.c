@@ -11,5 +11,5 @@ int singleNumber(int* nums, int numsSize) {
         result |=(1U<<i);
        }
     }
-    return result;
+    return (int)result;
 }
